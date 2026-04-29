@@ -1,6 +1,5 @@
 # Brainfuck interpreter
-welk i am too lazy to write a readme this time soooo...  
-anyways the files are posted in Releases
+no readme this time sorry :P
 
 ## Usage
 ```
